@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "card_name": "CredOptima Traveller Elite",
+    "annual_fee": 5000,
+    "waiver_spend": 500000,
+    "reward_rules": [
+      { "category": "annual_domestic_flights", "rate": 0.10, "is_flat_value": true },
+      { "category": "annual_international_flights", "rate": 0.10, "is_flat_value": true },
+      { "category": "monthly_dining_spend", "rate": 0.02, "is_flat_value": false }
+    ],
+    "perks": [
+      { "type": "lounge_access", "value": 5000 }
+    ]
+  },
+  {
+    "id": 2,
+    "card_name": "CredOptima Foodie Plus",
+    "annual_fee": 1000,
+    "waiver_spend": 100000,
+    "reward_rules": [
+      { "category": "monthly_dining_spend", "rate": 0.05, "is_flat_value": false },
+      { "category": "monthly_grocery_spend", "rate": 0.02, "is_flat_value": false }
+    ],
+    "perks": [
+      { "type": "dining_membership", "value": 1000 }
+    ]
+  },
+  {
+    "id": 3,
+    "card_name": "CredOptima E-Shop Daily",
+    "annual_fee": 500,
+    "waiver_spend": 50000,
+    "reward_rules": [
+      { "category": "monthly_online_shopping_spend", "rate": 0.05, "is_flat_value": false },
+      { "category": "monthly_other_spend", "rate": 0.01, "is_flat_value": false }
+    ],
+    "perks": []
+  },
+  {
+    "id": 4,
+    "card_name": "CredOptima Lifetime Free",
+    "annual_fee": 0,
+    "waiver_spend": 0,
+    "reward_rules": [
+      { "category": "monthly_dining_spend", "rate": 0.01, "is_flat_value": false },
+      { "category": "monthly_other_spend", "rate": 0.01, "is_flat_value": false }
+    ],
+    "perks": []
+  },
+  {
+    "id": 5,
+    "card_name": "CredOptima Utility Shield",
+    "annual_fee": 500,
+    "waiver_spend": 50000,
+    "reward_rules": [
+      { "category": "monthly_fuel_spend", "rate": 0.05, "is_flat_value": false },
+      { "category": "monthly_utility_spend", "rate": 0.05, "is_flat_value": false }
+    ],
+    "perks": []
+  }
+]
